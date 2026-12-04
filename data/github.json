@@ -1,5 +1,5 @@
 {
-  "public_repos": 44,
+  "public_repos": 45,
   "repos": {
     "3D-PORTFOLIO": {
       "language": "JavaScript",
@@ -50,6 +50,10 @@
       "stars": 0
     },
     "nexus_project": {
+      "language": "TypeScript",
+      "stars": 0
+    },
+    "pendulum": {
       "language": "TypeScript",
       "stars": 0
     },
