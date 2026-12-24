@@ -1,5 +1,5 @@
 {
-  "public_repos": 45,
+  "public_repos": 46,
   "repos": {
     "3D-PORTFOLIO": {
       "language": "JavaScript",
@@ -15,6 +15,10 @@
     },
     "amazon-clone-project": {
       "language": "TypeScript",
+      "stars": 0
+    },
+    "auto-commit-bot": {
+      "language": null,
       "stars": 0
     },
     "auto-dm-insta": {
